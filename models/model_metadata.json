@@ -1,0 +1,132 @@
+{
+  "best_model_name": "Random Forest",
+  "selection_criterion": "5-Fold CV RMSE (computed on training split only)",
+  "best_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 200
+  },
+  "feature_columns": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Stories",
+    "Parking"
+  ],
+  "numeric_features": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Stories",
+    "Parking"
+  ],
+  "categorical_features": [],
+  "target_column": "Price",
+  "feature_bounds": {
+    "Area": {
+      "min": 800.0,
+      "max": 3300.0,
+      "mean": 1799.19,
+      "median": 1760.0
+    },
+    "Bedrooms": {
+      "min": 2.0,
+      "max": 6.0,
+      "mean": 3.8,
+      "median": 4.0
+    },
+    "Bathrooms": {
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 2.7,
+      "median": 3.0
+    },
+    "Stories": {
+      "min": 1.0,
+      "max": 4.0,
+      "mean": 2.22,
+      "median": 2.0
+    },
+    "Parking": {
+      "min": 0.0,
+      "max": 3.0,
+      "mean": 1.75,
+      "median": 2.0
+    }
+  },
+  "dataset_path": "house_prices.csv",
+  "dataset_rows": 99,
+  "dataset_sha256": "fc69dc2a398cd7d935acc838826c477632777cf1cbe9e14d211e57e94fb24924",
+  "train_samples": 79,
+  "test_samples": 20,
+  "cv_splits": 5,
+  "random_state": 42,
+  "cv_rmse_mean": 1302907.76,
+  "cv_rmse_std": 447371.46,
+  "cv_mae_mean": 963156.96,
+  "cv_r2_mean": 0.995,
+  "prediction_interval_z": 1.96,
+  "interval_half_width": 2553699.21,
+  "train_metrics": {
+    "r2": 0.9994,
+    "adjusted_r2": 0.9993,
+    "mae": 355090.19,
+    "mse": 235518183583.86,
+    "rmse": 485302.16,
+    "mape": 0.84,
+    "max_error": 2254200.0
+  },
+  "test_metrics": {
+    "r2": 0.9954,
+    "adjusted_r2": 0.9938,
+    "mae": 1008843.75,
+    "mse": 1835481022406.25,
+    "rmse": 1354799.26,
+    "mape": 2.19,
+    "max_error": 3653300.0
+  },
+  "residual_summary": {
+    "mean": -452136.25,
+    "std": 1310304.84,
+    "min": -2615450.0,
+    "q25": -1059525.0,
+    "median": -514250.0,
+    "q75": 58331.25,
+    "max": 3653300.0
+  },
+  "fit_diagnosis": {
+    "status": "well_generalized",
+    "train_test_r2_gap": 0.004,
+    "train_cv_r2_gap": 0.0044,
+    "note": "Training, cross-validation, and test R\u00b2 scores are closely aligned."
+  },
+  "baseline_ols_intercept": -10581762.0727,
+  "baseline_ols_coefficients": {
+    "Area": {
+      "raw": 28946.2129,
+      "standardized": 17937841.2511
+    },
+    "Bedrooms": {
+      "raw": -195522.8275,
+      "standardized": -220758.668
+    },
+    "Bathrooms": {
+      "raw": 1765498.4587,
+      "standardized": 1958487.7591
+    },
+    "Stories": {
+      "raw": 99820.2638,
+      "standardized": 82120.8766
+    },
+    "Parking": {
+      "raw": -185723.2138,
+      "standardized": -165969.4351
+    }
+  },
+  "trained_at_utc": "2026-12-23T06:59:26.775216+00:00",
+  "sklearn_version": "1.9.0",
+  "currency_code": "INR",
+  "currency_symbol": "\u20b9",
+  "price_multiplier": 85.0,
+  "raw_dataset_currency": "USD (converted to INR at 1 USD = \u20b985)"
+}

@@ -1,0 +1,19 @@
+# Core ML & Data Science
+pandas>=2.2.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+scipy>=1.13.0,<2.0.0
+joblib>=1.4.0,<2.0.0
+
+# Visualization
+matplotlib>=3.9.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+
+# Web Dashboard & REST API
+streamlit>=1.38.0,<2.0.0
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.30.0,<1.0.0
+
+# Testing
+pytest>=8.0.0,<10.0.0
+httpx>=0.27.0,<1.0.0

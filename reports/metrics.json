@@ -1,0 +1,70 @@
+{
+  "selected_model": "Random Forest",
+  "currency_code": "INR",
+  "currency_symbol": "\u20b9",
+  "price_multiplier": 85.0,
+  "cv_metrics": {
+    "r2_mean": 0.995,
+    "r2_std": 0.0026,
+    "mae_mean": 963156.96,
+    "mae_std": 114389.33,
+    "rmse_mean": 1302907.76,
+    "rmse_std": 447371.46
+  },
+  "train_metrics": {
+    "r2": 0.9994,
+    "adjusted_r2": 0.9993,
+    "mae": 355090.19,
+    "mse": 235518183583.86,
+    "rmse": 485302.16,
+    "mape": 0.84,
+    "max_error": 2254200.0
+  },
+  "test_metrics": {
+    "r2": 0.9954,
+    "adjusted_r2": 0.9938,
+    "mae": 1008843.75,
+    "mse": 1835481022406.25,
+    "rmse": 1354799.26,
+    "mape": 2.19,
+    "max_error": 3653300.0
+  },
+  "residual_summary": {
+    "mean": -452136.25,
+    "std": 1310304.84,
+    "min": -2615450.0,
+    "q25": -1059525.0,
+    "median": -514250.0,
+    "q75": 58331.25,
+    "max": 3653300.0
+  },
+  "fit_diagnosis": {
+    "status": "well_generalized",
+    "train_test_r2_gap": 0.004,
+    "train_cv_r2_gap": 0.0044,
+    "note": "Training, cross-validation, and test R\u00b2 scores are closely aligned."
+  },
+  "baseline_ols_intercept": -10581762.0727,
+  "baseline_ols_coefficients": {
+    "Area": {
+      "raw": 28946.2129,
+      "standardized": 17937841.2511
+    },
+    "Bedrooms": {
+      "raw": -195522.8275,
+      "standardized": -220758.668
+    },
+    "Bathrooms": {
+      "raw": 1765498.4587,
+      "standardized": 1958487.7591
+    },
+    "Stories": {
+      "raw": 99820.2638,
+      "standardized": 82120.8766
+    },
+    "Parking": {
+      "raw": -185723.2138,
+      "standardized": -165969.4351
+    }
+  }
+}

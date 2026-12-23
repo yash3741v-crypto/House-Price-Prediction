@@ -1,0 +1,215 @@
+{
+  "rows": 99,
+  "columns": 6,
+  "column_names": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Stories",
+    "Parking",
+    "Price"
+  ],
+  "dtypes": {
+    "Area": "int64",
+    "Bedrooms": "int64",
+    "Bathrooms": "int64",
+    "Stories": "int64",
+    "Parking": "int64",
+    "Price": "float64"
+  },
+  "numeric_features": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Stories",
+    "Parking"
+  ],
+  "categorical_features": [],
+  "missing_values": {
+    "Area": 0,
+    "Bedrooms": 0,
+    "Bathrooms": 0,
+    "Stories": 0,
+    "Parking": 0,
+    "Price": 0
+  },
+  "total_missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_rows": 0,
+  "outliers_iqr": {
+    "Area": 0,
+    "Bedrooms": 0,
+    "Bathrooms": 0,
+    "Stories": 0,
+    "Parking": 0,
+    "Price": 0
+  },
+  "summary_statistics": {
+    "Area": {
+      "count": 99.0,
+      "mean": 1799.19,
+      "std": 639.28,
+      "min": 800.0,
+      "25%": 1290.0,
+      "50%": 1760.0,
+      "75%": 2275.0,
+      "max": 3300.0
+    },
+    "Bedrooms": {
+      "count": 99.0,
+      "mean": 3.8,
+      "std": 1.14,
+      "min": 2.0,
+      "25%": 3.0,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 6.0
+    },
+    "Bathrooms": {
+      "count": 99.0,
+      "mean": 2.7,
+      "std": 1.13,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    "Stories": {
+      "count": 99.0,
+      "mean": 2.22,
+      "std": 0.84,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 4.0
+    },
+    "Parking": {
+      "count": 99.0,
+      "mean": 1.75,
+      "std": 0.91,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 3.0
+    },
+    "Price": {
+      "count": 99.0,
+      "mean": 45310151.52,
+      "std": 20071488.39,
+      "min": 16150000.0,
+      "25%": 28985000.0,
+      "50%": 44370000.0,
+      "75%": 61285000.0,
+      "max": 89250000.0
+    }
+  },
+  "feature_bounds": {
+    "Area": {
+      "min": 800.0,
+      "max": 3300.0,
+      "mean": 1799.19,
+      "median": 1760.0
+    },
+    "Bedrooms": {
+      "min": 2.0,
+      "max": 6.0,
+      "mean": 3.8,
+      "median": 4.0
+    },
+    "Bathrooms": {
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 2.7,
+      "median": 3.0
+    },
+    "Stories": {
+      "min": 1.0,
+      "max": 4.0,
+      "mean": 2.22,
+      "median": 2.0
+    },
+    "Parking": {
+      "min": 0.0,
+      "max": 3.0,
+      "mean": 1.75,
+      "median": 2.0
+    }
+  },
+  "target_correlations": {
+    "Area": 0.9969,
+    "Bathrooms": 0.9671,
+    "Bedrooms": 0.9587,
+    "Stories": 0.9354,
+    "Parking": 0.9162
+  },
+  "correlation_matrix": {
+    "Area": {
+      "Area": 1.0,
+      "Bedrooms": 0.9586,
+      "Bathrooms": 0.9642,
+      "Stories": 0.9374,
+      "Parking": 0.9188,
+      "Price": 0.9969
+    },
+    "Bedrooms": {
+      "Area": 0.9586,
+      "Bedrooms": 1.0,
+      "Bathrooms": 0.9645,
+      "Stories": 0.9192,
+      "Parking": 0.8951,
+      "Price": 0.9587
+    },
+    "Bathrooms": {
+      "Area": 0.9642,
+      "Bedrooms": 0.9645,
+      "Bathrooms": 1.0,
+      "Stories": 0.9113,
+      "Parking": 0.8808,
+      "Price": 0.9671
+    },
+    "Stories": {
+      "Area": 0.9374,
+      "Bedrooms": 0.9192,
+      "Bathrooms": 0.9113,
+      "Stories": 1.0,
+      "Parking": 0.8377,
+      "Price": 0.9354
+    },
+    "Parking": {
+      "Area": 0.9188,
+      "Bedrooms": 0.8951,
+      "Bathrooms": 0.8808,
+      "Stories": 0.8377,
+      "Parking": 1.0,
+      "Price": 0.9162
+    },
+    "Price": {
+      "Area": 0.9969,
+      "Bedrooms": 0.9587,
+      "Bathrooms": 0.9671,
+      "Stories": 0.9354,
+      "Parking": 0.9162,
+      "Price": 1.0
+    }
+  },
+  "vif": {
+    "Area": 29.09,
+    "Bedrooms": 18.84,
+    "Bathrooms": 20.33,
+    "Stories": 9.03,
+    "Parking": 6.96
+  },
+  "price_per_sqft": {
+    "min": 18789.47,
+    "max": 28513.94,
+    "mean": 24295.54,
+    "median": 25095.24,
+    "std": 2758.16
+  },
+  "currency_code": "INR",
+  "currency_symbol": "\u20b9",
+  "price_multiplier": 85.0
+}
